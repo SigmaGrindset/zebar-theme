@@ -1,0 +1,17 @@
+.date {
+  /* width: 3.8rem; */
+  color: #fff;
+  white-space: nowrap;
+  /* overflow: hidden; */
+  font-size: 15px;
+
+  &.clicked-animated .content {
+    animation: appear 0.2s ease;
+  }
+}
+
+img {
+  width: 17px;
+  height: 17px;
+  margin-right: 2px;
+}
